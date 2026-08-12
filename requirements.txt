@@ -1,0 +1,11 @@
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-chroma>=0.1.0
+langgraph>=0.2.0
+chromadb>=0.5.0
+transformers>=4.51.0
+torch>=2.0.0
+sentence-transformers>=3.0.0
+python-dotenv>=1.0.0
+dashscope>=1.20.0          # 阿里云 DashScope SDK（调用Qwen API）
+openai>=1.0.0              # 兼容OpenAI接口
